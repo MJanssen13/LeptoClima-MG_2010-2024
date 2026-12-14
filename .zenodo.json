@@ -1,19 +1,37 @@
 {
     "upload_type": "software",
-    "title": "LeptoClima-MG: dados e códigos — Fatores climáticos e socioambientais associados à incidência de leptospirose em Minas Gerais, Brasil, 2010–2024",
-    "description": "<p>Códigos de análise em R e bancos de dados processados do estudo de séries temporais e análise espacial sobre a associação entre fatores climáticos e socioambientais e a incidência de leptospirose nos 853 municípios e 12 mesorregiões de Minas Gerais, Brasil, de 2010 a 2024, em série de 783 semanas epidemiológicas (11.542 casos notificados; 2.314 confirmados).</p><p><strong>Pipeline reprodutível</strong>, em cinco scripts temáticos executáveis nesta ordem: <em>01</em> tratamento dos dados (casos do SINAN/DATASUS, população e malha territorial do IBGE, clima da base Brazilian Daily Weather Gridded Data, saneamento do Censo 2022 e Índice de Vulnerabilidade Social do Atlas/Ipea); <em>02</em> análise temporal (correlação de Kendall com defasagem de duas semanas, regressão Binomial Negativa com diagnósticos de superdispersão e de autocorrelação residual, e figura da série); <em>03</em> análise espacial (estatística de Moran global, bivariada e local, mapas com os limites das mesorregiões e diagramas de dispersão); <em>04</em> caracterização descritiva dos casos, tendência anual por Mann-Kendall, ocupação e tabelas; <em>05</em> sensibilidade e robustez (regionalização alternativa, equações de estimação generalizadas com estrutura autorregressiva de primeira ordem, intervalos de confiança robustos, controle da taxa de descoberta falsa, confirmação laboratorial por critério, decomposição da variância do gradiente espacial, modelo binomial da confirmação induzida pela chuva, binomial negativa espacial com campo condicional autorregressivo, validação preditiva fora da amostra de um gatilho climatológico de alerta, estabilidade temporal do Índice de Vulnerabilidade Social com indicadores dos Censos de 2010 e 2022 e sensibilidade restrita aos casos confirmados por critério laboratorial e reprodução dos números citados no manuscrito).</p><p><strong>Acompanham o depósito:</strong> os bancos processados em <em>.rds</em> e as tabelas em <em>.csv</em>; as notificações anuais de leptospirose do SINAN/DATASUS em <em>.dbc</em>; o clima diário já extraído por município a partir das grades da BR-DWGD; as figuras em alta resolução; a lista nominal dos municípios em aglomerado espacial; e o material suplementar. As grades diárias em NetCDF da BR-DWGD e a base bruta nacional do Atlas da Vulnerabilidade Social <strong>não</strong> acompanham o depósito, por excederem 100 MB por arquivo; sua obtenção está descrita no README e, como o clima já extraído está incluído, as análises rodam sem elas.</p><p><strong>Reprodutibilidade.</strong> As versões de R e de cada pacote efetivamente usadas para produzir os resultados estão registradas em <em>AMBIENTE.md</em>. Análises realizadas em R 4.6.0.</p><p><strong>Novidades desta versão (v1.5.0).</strong> O script 05 ganha o bloco 34, que reproduz, na grafia do manuscrito revisado, cada número citado no Resumo e nos Resultados, com o bloco de origem, e recalcula os acrescentados na revisão (intervalo de confiança da incidência acumulada, pico anual, intervalos de confiança dos modelos espaciais, autocorrelação dos resíduos, variação do critério de Akaike e gradiente regional); a saída fica em <em>Resultados/numeros_do_texto.txt</em>. O material suplementar foi atualizado (nota da Figura suplementar 1). Dados e demais resultados não foram alterados.</p><p>Material de dados e códigos de manuscrito submetido a periódico científico, em avaliação. Distribuído sob a licença Creative Commons Atribuição 4.0 Internacional (CC BY 4.0); os dados de origem permanecem sujeitos aos termos de suas fontes públicas.</p>",
+    "title": "LeptoClima-MG: dados e códigos — Chuva e incidência de leptospirose em Minas Gerais, Brasil, 2010–2025",
+    "description": "<p>Códigos de análise em R e bancos de dados processados do estudo de séries temporais e análise espacial sobre a associação entre a precipitação e a incidência de leptospirose nos 853 municípios e 12 mesorregiões de Minas Gerais, Brasil, de 2010 a 2025 (835 semanas epidemiológicas; 12.752 casos notificados; 2.507 confirmados), com ajuste pela temperatura e por covariáveis socioambientais e avaliação do papel da averiguação (confirmação) dos casos.</p><p><strong>Pipeline reprodutível</strong>, com um script por objetivo, executáveis nesta ordem: <em>00</em> funções comuns; <em>01</em> preparo dos dados (casos do SINAN/DATASUS, população e indicadores censitários do IBGE, malha territorial, clima da base Brazilian Daily Weather Gridded Data, saneamento do Censo 2022, Índice de Vulnerabilidade Social do Ipea e regionalização de saúde da SES-MG); <em>02</em> descrição dos casos (incidência, perfil, completude, tendência de Mann-Kendall e sazonalidade); <em>03</em> análise temporal (correlação de Kendall, regressão binomial negativa com efeito fixo de mesorregião, diagnósticos, erros-padrão robustos, equações de estimação generalizadas autorregressivas, curva de defasagens de 0 a 6 semanas e teste de não linearidade); <em>04</em> análise espacial (taxas bayesianas empíricas local e padronizada, Moran global e bivariado, LISA com correção de Benjamini-Hochberg e modelo binomial negativo municipal com efeito espacial autorregressivo condicional intrínseco, além de modelos de erro espacial como sensibilidade); <em>05</em> averiguação (taxa de confirmação, realização e positividade do ELISA-IgM, decomposição da variância do gradiente e chuva × probabilidade de confirmação); <em>06</em> validação fora da amostra de um alerta baseado na chuva; <em>07</em> figuras e tabelas do artigo; <em>08</em> reprodução de cada número citado no artigo, com o resultado de origem, e registro do ambiente.</p><p><strong>Acompanham o depósito:</strong> os bancos processados em <em>.rds</em>; os resultados de cada análise em <em>Resultados/objetos</em>; as tabelas e a caracterização dos casos confirmados em <em>.csv</em>; as figuras do artigo em PDF, SVG e JPEG e a figura de validação do alerta; as notificações anuais de leptospirose do SINAN/DATASUS em <em>.dbc</em>; e o clima diário já extraído por município. As grades diárias em NetCDF da BR-DWGD e a base bruta nacional do Atlas da Vulnerabilidade Social <strong>não</strong> acompanham o depósito, por excederem 100 MB por arquivo; sua obtenção está descrita no README e, como o clima já extraído está incluído, as análises rodam sem elas.</p><p><strong>Reprodutibilidade.</strong> As versões de R e de cada pacote usadas para produzir os resultados estão registradas em <em>AMBIENTE.md</em>. Análises realizadas em R 4.6.0, com semente fixa nas análises por permutação.</p><p><strong>Novidades desta versão (v2.0.0).</strong> Série estendida a 2025; código reorganizado em um script por objetivo; modelo espacial principal passa a ser a binomial negativa com efeito espacial autorregressivo condicional; mapa e testes de autocorrelação espacial com taxas bayesianas empíricas; curva de defasagens e teste de não linearidade; avaliação da averiguação com o ELISA-IgM. Os scripts e resultados das versões anteriores permanecem disponíveis nas versões anteriores deste depósito.</p><p>Material de dados e códigos de manuscrito submetido a periódico científico. Distribuído sob a licença Creative Commons Atribuição 4.0 Internacional (CC BY 4.0); os dados de origem permanecem sujeitos aos termos de suas fontes públicas.</p>",
     "creators": [
-        { "name": "Janssen, Miguel Antonio", "orcid": "0009-0000-1484-7075" },
-        { "name": "Resende, Eduardo Soares", "orcid": "0009-0000-1720-5027" },
-        { "name": "Fernandes, Ana Paula", "orcid": "0000-0002-9974-0230" }
+        {
+            "name": "Janssen, Miguel Antonio",
+            "orcid": "0009-0000-1484-7075"
+        },
+        {
+            "name": "Resende, Eduardo Soares",
+            "orcid": "0009-0000-1720-5027"
+        },
+        {
+            "name": "Fernandes, Ana Paula",
+            "orcid": "0000-0002-9974-0230"
+        }
     ],
     "keywords": [
-        "leptospirose", "clima", "precipitação", "análise espacial",
-        "autocorrelação espacial de Moran", "Minas Gerais", "SINAN",
-        "BR-DWGD", "epidemiologia", "reprodutibilidade"
+        "leptospirose",
+        "clima",
+        "precipitação",
+        "análise espacial",
+        "séries temporais",
+        "taxa bayesiana empírica",
+        "modelo autorregressivo condicional",
+        "Minas Gerais",
+        "SINAN",
+        "BR-DWGD",
+        "epidemiologia",
+        "reprodutibilidade"
     ],
     "license": "cc-by-4.0",
     "access_right": "open",
-    "version": "v1.5.0",
+    "version": "v2.0.0",
     "language": "por"
 }

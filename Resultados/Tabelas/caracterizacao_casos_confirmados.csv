@@ -1,0 +1,33 @@
+"variavel","categoria","n","percentual","preenchidos"
+"Sexo","Masculino",2052,81.9,2507
+"Sexo","Feminino",455,18.1,2507
+"Faixa etaria (anos)","0-19",223,8.9,2507
+"Faixa etaria (anos)","20-39",940,37.5,2507
+"Faixa etaria (anos)","40-59",977,39,2507
+"Faixa etaria (anos)","60+",367,14.6,2507
+"Raca/cor","Branca",1156,50.8,2274
+"Raca/cor","Preta",168,7.4,2274
+"Raca/cor","Amarela",12,0.5,2274
+"Raca/cor","Parda",935,41.1,2274
+"Raca/cor","Indigena",3,0.1,2274
+"Hospitalizacao","Sim",1915,77.9,2458
+"Hospitalizacao","Nao",543,22.1,2458
+"Evolucao","Cura",2063,88.7,2325
+"Evolucao","Obito pelo agravo",224,9.6,2325
+"Evolucao","Obito por outra causa",38,1.6,2325
+"Criterio de confirmacao","Clinico-laboratorial",2214,90.7,2441
+"Criterio de confirmacao","Clinico-epidemiologico",227,9.3,2441
+"Ocupacao (grande grupo da CBO)","Trabalhador agropecuario, florestal ou da pesca",387,40.5,955
+"Ocupacao (grande grupo da CBO)","Outras ocupacoes",568,59.5,955
+"Exposicao: contato com roedores","Sim",576,26.2,2197
+"Exposicao: contato com roedores","Nao",1621,73.8,2197
+"Exposicao: lama ou enchente","Sim",735,32.7,2247
+"Exposicao: lama ou enchente","Nao",1512,67.3,2247
+"Exposicao: lixo ou entulho","Sim",560,25.3,2210
+"Exposicao: lixo ou entulho","Nao",1650,74.7,2210
+"Exposicao: caixa d'agua","Sim",226,10.3,2189
+"Exposicao: caixa d'agua","Nao",1963,89.7,2189
+"Exposicao: criacao de animais","Sim",876,39.3,2229
+"Exposicao: criacao de animais","Nao",1353,60.7,2229
+"Exposicao: plantio ou colheita","Sim",447,20.2,2210
+"Exposicao: plantio ou colheita","Nao",1763,79.8,2210
